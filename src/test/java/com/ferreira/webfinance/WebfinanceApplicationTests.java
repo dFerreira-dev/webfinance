@@ -1,10 +1,9 @@
 package com.ferreira.webfinance;
 
+import com.ferreira.webfinance.integration.config.BaseIntegrationTest;
 import org.junit.jupiter.api.Test;
-import org.springframework.boot.test.context.SpringBootTest;
 
-@SpringBootTest
-class WebfinanceApplicationTests {
+class WebfinanceApplicationTests extends BaseIntegrationTest {
 
 	@Test
 	void contextLoads() {
