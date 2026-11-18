@@ -10,6 +10,10 @@ import java.time.LocalDate;
 @NoArgsConstructor
 @AllArgsConstructor
 @Entity
+@Table(name = "transaction", indexes = {
+        @Index(name = "idx_transaction_account_date", columnList = "account_id, transaction_date"),
+        @Index(name = "idx_transaction_date", columnList = "transaction_date")
+})
 @Data
 public class Transaction {
 
